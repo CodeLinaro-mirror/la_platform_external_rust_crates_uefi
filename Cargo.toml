@@ -84,7 +84,7 @@ version = "2.1.0"
 
 [features]
 alloc = []
-default = ["alloc", "log-debugcon"]
+default = ["log-debugcon"]
 global_allocator = []
 log-debugcon = []
 logger = []
